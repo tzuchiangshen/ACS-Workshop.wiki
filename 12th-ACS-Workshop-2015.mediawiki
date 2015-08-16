@@ -60,7 +60,7 @@ Please:
 | Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
-| <a href="./Slides-2015-UFRO/03-ACS-Functionality.pdf>A walk through ACS functionality</a>
+| <a href="./Slides-2015-UFRO/03-ACS-Functionality.pdf">A walk through ACS functionality</a>
 | Tzu-Chiang Shen
 |-
 | 11:20 - 12:10 
@@ -108,7 +108,7 @@ Please:
 |
 |-
 | 09:00 - 09:30
-| Test driven development and automatic unit testing
+| <a href="./Slides-2015-UFRO/08-ACS-Test-Driven-Development.pdf">Test driven development and automatic unit testing</a>
 | Tzu-Chiang Shen
 |-
 | 09:30 - 10:00
