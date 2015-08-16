@@ -60,7 +60,7 @@ Please:
 | Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
-| A walk through ACS functionality
+| [A walk through ACS functionality](Slides-2015-UFRO/02-ACS-Component-Container.pdf)
 | Tzu-Chiang Shen
 |-
 | 11:20 - 12:10 
