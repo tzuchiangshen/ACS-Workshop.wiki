@@ -76,7 +76,7 @@ Please:
 | All
 |-
 | 13:30 - 14:00 
-| <a href="./Slides-2015-UFRO/05-ACS-Project-Lifecycle.pdf">Project life-cycle and software engineering basics</a>
+| <a href="./Slides-2015-UFRO/05-ACS-Project-Lifecycle.pdf">Project life-cycle</a> and <a href="./Slides-2015-UFRO/ 06-ACS-Software-Engineering-Basics.pdf">software engineering basics</a>
 | Ruben Soto 
 |-
 | 14:00 - 14:20 
@@ -96,7 +96,7 @@ Please:
 | All
 |-
 | 15:30 - 16:00 
-| <a href="./Slides-2015-UFRO/06-ACS-Software-Engineering-Basics.pdf">Component implementation guidelines</a>
+| Component implementation guidelines
 | Ruben Soto 
 |-
 | 16:00 - 17:15 
