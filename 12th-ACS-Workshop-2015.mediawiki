@@ -68,7 +68,7 @@ Please:
 | All
 |-
 | 12:10 - 12:30 
-| Project definition and group assignments
+| <a href="./Slides-2015-UFRO/04-Observatory-Software-Toy-Model.pdf">Project definition and group assignments</a>
 | Jorge Ibsen
 |-
 | 12:30 - 13:30 
