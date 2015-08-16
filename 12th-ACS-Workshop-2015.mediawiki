@@ -48,7 +48,7 @@ Please:
 | Jorge Ibsen
 |-
 | 09:30 - 10:30
-| Introduction to the ALMA Common Software Framework 
+| <a href="../Slides-2015-UFRO/01-ACS-Introduction.pdf">Introduction to the ALMA Common Software Framework</a>
 | Jorge Ibsen
 |-
 | 10:30 - 10:40
@@ -76,7 +76,7 @@ Please:
 | All
 |-
 | 13:30 - 14:00 
-| Project life-cycle and software engineering basics
+| <a href="./Slides-2015-UFRO/05-ACS-Project-Lifecycle.pdf">Project life-cycle and software engineering basics</a>
 | Ruben Soto 
 |-
 | 14:00 - 14:20 
@@ -84,7 +84,7 @@ Please:
 | All
 |-
 | 14:20 - 14:50 
-| Software deployment: The configuration database (Arturo)
+| <a href="./Slides-2015-UFRO/07-ACS-Configuration-Database.pdf">Software deployment: The configuration database</a>
 | Arturo Hoffstadt 
 |-
 | 14:50 - 15:20 
@@ -96,7 +96,7 @@ Please:
 | All
 |-
 | 15:30 - 16:00 
-| Component implementation guidelines
+| <a href="./Slides-2015-UFRO/06-ACS-Software-Engineering-Basics.pdf">Component implementation guidelines</a>
 | Ruben Soto 
 |-
 | 16:00 - 17:15 
@@ -120,7 +120,7 @@ Please:
 | All
 |-
 | 10:15 - 10:45
-| Logging Systems Error Systems
+| <a href="./Slides-2015-UFRO/09-ACS-Logging-and-Error-Systems.pdf>Logging Systems Error Systems</a>
 | Ruben Soto 
 |-
 | 10:45 - 11:00
@@ -136,7 +136,7 @@ Please:
 | All
 |-
 | 13:30 - 13:50
-| Characteristic components: BACI Properties and DevIOs
+| <a href="./Slides-2015-UFRO/10-ACS-Characteristic-Components.pdf">Characteristic components: BACI Properties and DevIOs</a>
 | Arturo Hoffstadt
 |-
 | 13:50 - 15:30
