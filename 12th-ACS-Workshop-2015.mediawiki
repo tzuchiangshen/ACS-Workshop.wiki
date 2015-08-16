@@ -56,7 +56,7 @@ Please:
 | All
 |-
 | 10:40 - 11:00
-| [https://tzuchiangshen/ACS-Workshop/wiki/Slides-2015-UFRO/02-ACS-Component-Container.pdf Model and Lifecycle Management]
+| [relatve:Slides-2015-UFRO/02-ACS-Component-Container.pdf Model and Lifecycle Management]
 | Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
