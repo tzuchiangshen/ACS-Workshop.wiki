@@ -96,7 +96,7 @@ Please:
 | All
 |-
 | 15:30 - 16:00 
-| Component implementation guidelines
+| <a href="Slides-2015-UFRO/07.1-ACS-Component-Implemenation-Guideline.pptx">Component implementation guidelines</a>
 | Ruben Soto 
 |-
 | 16:00 - 17:15 
